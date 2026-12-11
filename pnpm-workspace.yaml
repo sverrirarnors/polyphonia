@@ -1,0 +1,4 @@
+overrides:
+  # 1.16.12+ unpacks its native binary into a cache directory, which Cloudflare's
+  # build image fails the safety checks for (ERR_SWC_NATIVE_CACHE).
+  "@swc/core": 1.16.2
