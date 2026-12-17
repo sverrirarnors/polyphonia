@@ -180,19 +180,19 @@
   },
   {
     "date": "2026-12-17",
-    "time": "19:30-22:00",
+    "time": "17:45-22:00",
     "location": "Kirche Neumünster",
-    "notes_de": "Konzert",
-    "notes_en": "Concert",
+    "notes_de": "Konzert (Beginn 19:30)",
+    "notes_en": "Concert (starts 19:30)",
     "section": "tutti",
     "highlight": true
   },
   {
     "date": "2026-12-18",
-    "time": "19:30-22:00",
+    "time": "17:45-22:00",
     "location": "Grosser Saal des Konservatoriums Zürich",
-    "notes_de": "Konzert",
-    "notes_en": "Concert",
+    "notes_de": "Konzert (Beginn 19:30)",
+    "notes_en": "Concert (starts 19:30)",
     "section": "tutti",
     "highlight": true
   }
