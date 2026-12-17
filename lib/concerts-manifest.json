@@ -650,7 +650,8 @@
           "ticketUrl": "https://eventfrog.ch/HS26_2"
         }
       ],
-      "poster": "/images/concerts/hs26.jpg"
+      "poster": "/images/concerts/hs26.jpg",
+      "program": "https://media.polyphonia.ch/pdfs/Programme%20booklet%20HS26%20english%20version.pdf"
     }
   }
 }
